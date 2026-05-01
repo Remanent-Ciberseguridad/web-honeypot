@@ -1,0 +1,10 @@
+admin
+administrator
+root
+user
+remanent
+guest
+test
+superuser
+manager
+support

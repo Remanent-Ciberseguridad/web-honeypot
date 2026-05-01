@@ -1,0 +1,170 @@
+[
+  {
+    "timestamp": "2026-05-01 13:02:54",
+    "ip": "192.168.1.143",
+    "usuario": "manager",
+    "password": "shadow",
+    "user_agent": "Mozilla/5.0 (Hydra)"
+  },
+  {
+    "timestamp": "2026-05-01 13:02:54",
+    "ip": "192.168.1.143",
+    "usuario": "manager",
+    "password": "654321",
+    "user_agent": "Mozilla/5.0 (Hydra)"
+  },
+  {
+    "timestamp": "2026-05-01 13:02:54",
+    "ip": "192.168.1.143",
+    "usuario": "manager",
+    "password": "superman",
+    "user_agent": "Mozilla/5.0 (Hydra)"
+  },
+  {
+    "timestamp": "2026-05-01 13:02:54",
+    "ip": "192.168.1.143",
+    "usuario": "support",
+    "password": "123456",
+    "user_agent": "Mozilla/5.0 (Hydra)"
+  },
+  {
+    "timestamp": "2026-05-01 13:02:54",
+    "ip": "192.168.1.143",
+    "usuario": "support",
+    "password": "password",
+    "user_agent": "Mozilla/5.0 (Hydra)"
+  },
+  {
+    "timestamp": "2026-05-01 13:02:55",
+    "ip": "192.168.1.143",
+    "usuario": "support",
+    "password": "admin",
+    "user_agent": "Mozilla/5.0 (Hydra)"
+  },
+  {
+    "timestamp": "2026-05-01 13:02:55",
+    "ip": "192.168.1.143",
+    "usuario": "support",
+    "password": "admin123",
+    "user_agent": "Mozilla/5.0 (Hydra)"
+  },
+  {
+    "timestamp": "2026-05-01 13:02:55",
+    "ip": "192.168.1.143",
+    "usuario": "manager",
+    "password": "batman",
+    "user_agent": "Mozilla/5.0 (Hydra)"
+  },
+  {
+    "timestamp": "2026-05-01 13:02:55",
+    "ip": "192.168.1.143",
+    "usuario": "support",
+    "password": "root",
+    "user_agent": "Mozilla/5.0 (Hydra)"
+  },
+  {
+    "timestamp": "2026-05-01 13:02:55",
+    "ip": "192.168.1.143",
+    "usuario": "support",
+    "password": "toor",
+    "user_agent": "Mozilla/5.0 (Hydra)"
+  },
+  {
+    "timestamp": "2026-05-01 13:02:55",
+    "ip": "192.168.1.143",
+    "usuario": "support",
+    "password": "qwerty",
+    "user_agent": "Mozilla/5.0 (Hydra)"
+  },
+  {
+    "timestamp": "2026-05-01 13:02:55",
+    "ip": "192.168.1.143",
+    "usuario": "support",
+    "password": "abc123",
+    "user_agent": "Mozilla/5.0 (Hydra)"
+  },
+  {
+    "timestamp": "2026-05-01 13:02:55",
+    "ip": "192.168.1.143",
+    "usuario": "support",
+    "password": "welcome",
+    "user_agent": "Mozilla/5.0 (Hydra)"
+  },
+  {
+    "timestamp": "2026-05-01 13:02:55",
+    "ip": "192.168.1.143",
+    "usuario": "support",
+    "password": "remanent",
+    "user_agent": "Mozilla/5.0 (Hydra)"
+  },
+  {
+    "timestamp": "2026-05-01 13:02:55",
+    "ip": "192.168.1.143",
+    "usuario": "support",
+    "password": "remanent123",
+    "user_agent": "Mozilla/5.0 (Hydra)"
+  },
+  {
+    "timestamp": "2026-05-01 13:02:55",
+    "ip": "192.168.1.143",
+    "usuario": "support",
+    "password": "P@ssw0rd",
+    "user_agent": "Mozilla/5.0 (Hydra)"
+  },
+  {
+    "timestamp": "2026-05-01 13:02:55",
+    "ip": "192.168.1.143",
+    "usuario": "support",
+    "password": "monkey",
+    "user_agent": "Mozilla/5.0 (Hydra)"
+  },
+  {
+    "timestamp": "2026-05-01 13:02:55",
+    "ip": "192.168.1.143",
+    "usuario": "support",
+    "password": "shadow",
+    "user_agent": "Mozilla/5.0 (Hydra)"
+  },
+  {
+    "timestamp": "2026-05-01 13:02:55",
+    "ip": "192.168.1.143",
+    "usuario": "support",
+    "password": "letmein",
+    "user_agent": "Mozilla/5.0 (Hydra)"
+  },
+  {
+    "timestamp": "2026-05-01 13:02:55",
+    "ip": "192.168.1.143",
+    "usuario": "support",
+    "password": "master",
+    "user_agent": "Mozilla/5.0 (Hydra)"
+  },
+  {
+    "timestamp": "2026-05-01 13:02:55",
+    "ip": "192.168.1.143",
+    "usuario": "support",
+    "password": "654321",
+    "user_agent": "Mozilla/5.0 (Hydra)"
+  },
+  {
+    "timestamp": "2026-05-01 13:02:55",
+    "ip": "192.168.1.143",
+    "usuario": "support",
+    "password": "superman",
+    "user_agent": "Mozilla/5.0 (Hydra)"
+  },
+  {
+    "timestamp": "2026-05-01 13:02:55",
+    "ip": "192.168.1.143",
+    "usuario": "support",
+    "password": "batman",
+    "user_agent": "Mozilla/5.0 (Hydra)"
+  },
+  {
+    "timestamp": "2026-05-01 13:20:21",
+    "ip": "192.168.1.143",
+    "usuario": "admin",
+    "password": "admin",
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:140.0) Gecko/20100101 Firefox/140.0"
+  }
+]
